@@ -1,0 +1,9 @@
+ul {
+    list-style: none;   /* remove dots */
+    padding: 0;         /* remove left space */
+    margin: 0;          /* remove extra gap */
+}
+
+li {
+    text-align: center; /* center names */
+}
